@@ -1,0 +1,9 @@
+{
+  "model": "gpt-6-luna",
+  "temperature": 0,
+  "max_completion_tokens": 300,
+  "reasoning_effort": "none",
+  "output_format_mode": "text",
+  "timeout_seconds": 30,
+  "max_retries": 0
+}
